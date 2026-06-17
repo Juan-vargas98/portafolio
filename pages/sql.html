@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Proyectos SQL | Juan Vargas</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .card, .about { opacity: 1 !important; transform: translateY(0) !important; }
+    </style>
+</head>
+<body>
+
+<header class="about" style="background: #020617; border-bottom: 1px solid #111827;">
+    <h1 style="color: #facc15;">Gestión de Bases de Datos</h1>
+    <a href="../index.html" style="color: #22c55e; text-decoration: none; font-weight: bold;">⬅ Volver al Inicio</a>
+</header>
+
+<section class="cards">
+    <div class="card sql">
+        <h3>Arquitectura de Datos</h3>
+        <p>Creación de estructuras relacionales y consultas para gestión de información.</p>
+
+        <pre><code>
+-- Creación de tabla de usuarios
+CREATE TABLE usuarios (
+    id INT PRIMARY KEY,
+    nombre VARCHAR(50),
+    fecha_registro DATE
+);
+
+-- Consulta de verificación
+SELECT * FROM usuarios WHERE id = 1;
+        </code></pre>
+    </div>
+</section>
+
+</body>
+</html>
